@@ -4,12 +4,6 @@
 
 > Note: Je hebt hiervoor een betalend abonnement nodig van [Streamz](https://www.streamz.be/), of een Play More of Yugo abbonement bij Telenet.
 
-## Installatie
-
-Deze addon staat momenteel nog niet de repository van Kodi zelf, je moet deze voorlopig nog handmatig installeren en updaten.
-
-Je kan de [laatste release](https://github.com/add-ons/plugin.video.streamz/releases) downloaden, of een [development zip](https://github.com/add-ons/plugin.video.streamz/archive/master.zip) van Github downloaden met de laatste wijzigingen.
-
 ## Features
 
 De volgende features worden ondersteund:
@@ -45,8 +39,3 @@ Stem daarna toe om deze locaties te scannen.
     * Kies informatieleverancier: **Local information only**
     * Geselecteerde map bevat één enkele serie: **Uit**
     * Locatie uitsluiten van bibliotheekupdates: **Uit**
-
-## Disclaimer
-
-Deze add-on wordt niet ondersteund door Streamz BV, en wordt aangeboden 'as is', zonder enige garantie.
-Streamz is een merk van Streamz BV, een joint-venture tussen Telenet en DPG Media.
