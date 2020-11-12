@@ -5,4 +5,4 @@
 - [[Integratie met Kodi|Integratie-met-Kodi]]
 
 **Development:**
-- [[API|Streamz API]]
+- [[Streamz API|API]]
