@@ -1,3 +1,11 @@
+### Installatie vanuit de Kodi repository
+
+Dit is de aanbevolen manier om de Add-on te installeren omdat op deze manier Kodi de Add-on automatisch kan updaten als er een nieuwe versie is.
+
+1. Ga naar **Instellingen** > **Addons** > **Installeer van repository** en kies voor **Kodi Add-on repository**.
+1. Ga naar **Video add-ons** and kies **Streamz**.
+1. Selecteer **Installeer** in het Addon information scherm en volg de instructies.
+
 ### Handmatige installatie
 
 Je kan kiezen tussen de [laatste release](https://github.com/add-ons/plugin.video.streamz/releases), of een [development zip](https://github.com/add-ons/plugin.video.streamz/archive/master.zip) voor de allerlaatste aanpassingen.
